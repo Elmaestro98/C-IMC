@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1764453313 source:c:\langagec\etateau\main.c
+	<stdio.h>
+	<stdlib.h>
+
